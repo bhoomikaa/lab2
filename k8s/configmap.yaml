@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: yelp-config
+  namespace: yelp-prototype
+data:
+  MONGODB_URI: "mongodb://mongodb:27017"
+  MONGODB_DB: "yelp_prototype"
+  KAFKA_BOOTSTRAP_SERVERS: "kafka:9092"
+  UPLOAD_DIR: "/app/uploads"
+  ALLOWED_ORIGINS: "http://frontend,http://frontend:80,http://localhost,http://localhost:80"
